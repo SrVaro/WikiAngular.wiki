@@ -1,5 +1,3 @@
-# Observables
-
 Los observables proporcionan soporte para pasar mensajes entre editores y suscriptores en su aplicación. Los observables ofrecen beneficios significativos sobre otras técnicas para el manejo de eventos, la programación asíncrona y el manejo de múltiples valores.
 
 Los observables son declarativos, es decir, se define una función para la publicación de valores, pero no se ejecuta hasta que un consumidor se suscribe a ella. El consumidor suscrito recibe notificaciones hasta que la función se completa o hasta que se da de baja.

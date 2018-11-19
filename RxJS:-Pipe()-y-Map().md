@@ -26,3 +26,24 @@ Este sería un ejemplo de un método en la cual la función **pipe()** hace uso 
 `
 
 Y así hacemos uso de unas de las gran ventajas que nos proporciona la función **pipe()** para usar varios operadores.
+
+### Algunos ejemplos vistos en clase
+En este caso usamos la función **pipe()** para poder utilizar el operador **map()** y poder recoger de nuestra base de datos los presupuestos guardados.
+
+`getPresupuestos() {
+    return this.http.get(this.presURL).pipe(map(res => res.json()));
+  }
+`
+
+Y en este otro caso hacemos uso también del operador **map()** para poder enviar los datos de nuestros presupuestos a la base de datos
+
+`postPresupuesto(presupuesto: any) {
+    const newpres = JSON.stringify(presupuesto);
+    const headers = new Headers({
+      'Content-Type': 'application/json'
+    });
+    return this.http.post(this.presURL, newpres, { headers }).pipe(map(res => {
+      console.log(res.json());
+      return res.json();
+    }))
+  }`

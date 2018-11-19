@@ -298,7 +298,7 @@ Cambiar lo observable para que sea multidifusión podría ser algo como esto:
       };
     }
 
-// Ejecutar a través de una matriz de números, emitiendo un valor
+    // Ejecutar a través de una matriz de números, emitiendo un valor
     // por segundo hasta que llegue al final de la matriz.
     function doSequence (observador, arr, idx) {
       return setTimeout (() => {
@@ -310,7 +310,7 @@ Cambiar lo observable para que sea multidifusión podría ser algo como esto:
         }
       }, 1000);
     }
-     
+
     // Crear un nuevo observable que entregará la secuencia anterior
     const multicastSequence = new Observable (multicastSequenceSubscriber ());
      

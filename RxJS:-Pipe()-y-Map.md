@@ -1,4 +1,4 @@
-# RXJS
+# RxJS
 
 RxJS (Reactive Extensions for JavaScript) es una librería que se utiliza para hacer programación reactiva y obtener resultados asíncronos en nuestra aplicación.
 Esta librería nos proporciona una gran cantidad de funciones para crear y trabajar con "observables".

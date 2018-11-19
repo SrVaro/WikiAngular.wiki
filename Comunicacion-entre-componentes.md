@@ -6,15 +6,25 @@ Esta solucion es la optima cuando los componentes que queremos comunicar estan e
 
 Como ejemplo crearemos un menu superior y un boton para abrirlo y cerrarlo:
 
+Tendremos dos componentes: un boton, y un side-bar
+
+La estructura del HTML sera la siguiente:
+
+`<app-side-bar #sideBar></app-side-bar>
+<app-side-bar-toggle [sideBar]="sideBar"></app-side-bar-toggle> 
+
+Dentro del componente del boton tendremos como Input el menu y tendremos un listener para que cuando hagamos click en el boton, el componente llame a la funcion toggle() que se encuentra en el menu.
 
 
 
+
+
+***
 
 ## 2. Comunicación a traves de un componente padre.
 Esta solucion nos viene bien cuando es sencillo controlar el estado de un componente a traves de un padre y nos evita crear un nuevo servicio para solo un par de variables.
 
-> <app-side-bar-toggle [sideBar]="sideBar"></app-side-bar-toggle>
-> <app-side-bar #sideBar></app-side-bar>
+
 
 
 

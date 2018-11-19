@@ -1,4 +1,3 @@
-# Promises
 Las **promesas** se utilizan para la realización de tareas asíncronas, podemos decir que son objetos de JavaScript usados para sustituir de alguna manera a los callbacks (devolución de llamada o retrollamada).
 
 Una promesa puede tener 4 estados:

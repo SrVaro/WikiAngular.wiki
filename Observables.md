@@ -343,9 +343,9 @@ Los observables de multidifusión requieren un poco más de configuración, pero
 
 Debido a que los observables producen valores de forma asíncrona, try / catch no detectará los errores de manera efectiva. En su lugar, maneja los errores especificando una devolución de llamada de error en el observador. La producción de un error también hace que el observable limpie las suscripciones y deje de generar valores. Un observable puede producir valores (llamar a la siguiente devolución de llamada), o puede completar, llamando a la devolución de llamada completa o por error.
 
-myObservable.subscribe ({
-  next (num) {console.log ('Next num:' + num)},
-  error (err) {console.log ('Recibió un error:' + err)}
-});
+     myObservable.subscribe ({
+       next (num) {console.log ('Next num:' + num)},
+       error (err) {console.log ('Recibió un error:' + err)}
+     });
 
 El tratamiento de errores (y específicamente la recuperación de un error) se trata con más detalle en una sección posterior.

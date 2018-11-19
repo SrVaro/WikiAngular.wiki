@@ -13,6 +13,9 @@ Como ejemplo crearemos un menu superior y un boton para abrirlo y cerrarlo:
 ## 2. Comunicación a traves de un componente padre.
 Esta solucion nos viene bien cuando es sencillo controlar el estado de un componente a traves de un padre y nos evita crear un nuevo servicio para solo un par de variables.
 
+> <app-side-bar-toggle [sideBar]="sideBar"></app-side-bar-toggle>
+> <app-side-bar #sideBar></app-side-bar>
+
 
 
 

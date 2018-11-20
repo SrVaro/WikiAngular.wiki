@@ -21,9 +21,11 @@ Este sería un código de ejemplo de como ser usaría el operador "map" en una f
 
 Este sería un ejemplo de un método en la cual la función **pipe()** hace uso de varios operadores:
 
-`myObservable.pipe(map(data => data * 2), switchMap(...), throttle(...))
+
+
+myObservable.pipe(map(data => data * 2), switchMap(...), throttle(...))
   .subscribe(...);
-`
+
 
 Y así hacemos uso de unas de las gran ventajas que nos proporciona la función **pipe()** para usar varios operadores.
 

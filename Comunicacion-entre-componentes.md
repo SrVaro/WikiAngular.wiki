@@ -6,14 +6,14 @@ Esta solucion es la optima cuando los componentes que queremos comunicar estan e
 
 Como ejemplo crearemos un menu lateral y un boton con el que poder abrirlo y cerrarlo:
 
-Tendremos dos componentes: un boton, y un side-bar.
+Tendremos dos componentes: un boton, y un el menu.
 
-La estructura del HTML sera la siguiente:
+El HTML de la aplicacion sera el siguiente:
 
     <app-side-bar #sideBar>
     </app-side-bar> <app-side-bar-toggle [sideBar]="sideBar"></app-side-bar-toggle>
 
-Dentro del componente del boton tendremos como Input el menu lateral y tendremos un listener para que cuando hagamos click en el boton, el componente llame a la funcion toggle() que se encuentra en el menu.
+Dentro del componente del boton tendremos como Input el menu lateral y tendremos un listener para que cuando hagamos click en el boton, el componente llame a la funcion toggle() que se encuentra en el menu, al cual podemos acceder gracias al Input.
 
     @Input() sideBar: SideBarComponent;
 
@@ -22,7 +22,7 @@ Dentro del componente del boton tendremos como Input el menu lateral y tendremos
         this.sideBar.toggle();
     }
 
-Dentro del componente del menu tendremos una variable booleana que nos indicara si el menu esta abierto o cerrado y una funcion que cambiara esta variable de un estado a otro
+Dentro del componente del menu tendremos una variable booleana que nos indicara si el menu esta abierto o cerrado y una funcion que cambiara esta variable de un estado a otro.
 
     @HostBinding('class.is-open')
     isOpen = false;
@@ -37,17 +37,15 @@ Dentro del componente del menu tendremos una variable booleana que nos indicara 
 ## 2. Comunicación a traves de un componente padre.
 Esta solucion nos viene bien cuando es sencillo controlar el estado de un componente a traves de un padre y nos evita crear un nuevo servicio para solo un par de variables.
 
-Como ejemplo implementaremos la misma barra lateral que antes pero con este otro enfoque:
-
-En el html de nuestra aplicacion tendremos los dos componentes 
+En el HTML de nuestra aplicación estara formado.
 
     <app-side-bar-toggle (toggle)="toggleSideBar()"> </app-side-bar-toggle>
     <app-side-bar [isOpen]="sideBarIsOpened"> </app-side-bar>
 
-Esta vez tendremos la variable sideBarIsOpened en el componente padre
+Esta vez tendremos una variable sideBarIsOpened en el componente padre.
 
     sideBarIsOpened = false;
- 
+
     toggleSideBar(shouldOpen: boolean) {
         this.sideBarIsOpened = !this.sideBarIsOpened;
     }
@@ -69,14 +67,12 @@ Y finalmente en el componente del menu tendremos la variable isOpen.
 ## 3. Comunicación a traves de un servicio
 En el caso caso de que varios componentes necesiten accder a las propiedas de otro componente necesitaremos un **servicio**.
 
-Como ejemplo cojeremos el mismo que en los casos anteriores, pero esta vez necesitaremos accedre a nuestro menu lateral desde diferentes lugares de la aplicación.
-
 El html de la aplicacion tendremos nuestros componentes sin mas.
 
     <app-side-bar-toggle></app-side-bar-toggle>
     <app-side-bar></app-side-bar>
 
-En el componente de boton importaremos nuestro servicio y posteriormente accederemos a un metodo de este servicio al hacer click en el boton.
+En el componente de boton declaramos nuestro servicio y posteriormente accederemos al metodo del mismo al hacer click en el boton.
 
     constructor(
         private sideBarService: SideBarService

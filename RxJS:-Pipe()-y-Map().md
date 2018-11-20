@@ -23,8 +23,8 @@ Este sería un ejemplo de un método en la cual la función **pipe()** hace uso 
 
 
 
-myObservable.pipe(map(data => data * 2), switchMap(...), throttle(...))
-  .subscribe(...);
+    myObservable.pipe(map(data => data * 2), switchMap(...), throttle(...))
+    .subscribe(...);
 
 
 Y así hacemos uso de unas de las gran ventajas que nos proporciona la función **pipe()** para usar varios operadores.

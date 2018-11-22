@@ -14,13 +14,15 @@ La principal diferencia con Observable, es que las Promises esperan un solo valo
 Definimos `Promise` de la siguiente forma:
 
 
-    
+```php
     var promise = new Promise((resolve, reject) => {
         setTimeout(() => {
             console.log(“Tarea asíncrona completada");
           resolve();
        }, 1000);
        });
+```
+   
 
 
 En la definición anterior encontramos dentro de la creación de Promise las funciones `resolve` y `reject`, resolve es usada en caso favorable y reject en caso de error.
@@ -28,7 +30,7 @@ En la definición anterior encontramos dentro de la creación de Promise las fun
 Veamos un ejemplo mediante la función `doAsyncTask()` donde definimos promise para la realización de una tarea asíncrona:
 
 
-
+```php
     function doAsyncTask() {
       var promise = new Promise((resolve, reject) => {
         setTimeout(() => {
@@ -43,13 +45,13 @@ Veamos un ejemplo mediante la función `doAsyncTask()` donde definimos promise p
       return promise;
     }
 
-
+```
 
 La forma que tenemos de controlar promises es mediante los métodos `then()` y `catch()`
  y se utilizan de la siguiente forma:
 
 
-
+```php
     let error = false;
     function doAsyncTask() {
       var promise = new Promise((resolve, reject) => {
@@ -65,23 +67,24 @@ La forma que tenemos de controlar promises es mediante los métodos `then()` y `
       return promise;
     }
 
-
+```
 
 Al usar `then()` en la primera salida por consola saldrá la opción correcta y en la segunda el error:
 
 
-
+```php
     doAsyncTask().then(
 	(val)=> console.log(val),
 	(err)=> console.log(err)
     );
-
+```
 
 
 Para finalizar vamos a ver un ejemplo de manejo de errores mediante el método `catch()`:
 
 En este ejemplo hacemos que promise sea resuelto positivamente, pero imponemos mediante `then()` que lance una excepción de error para que mediante `catch()` la muestre por consola:
 
+```php
     let promise = Promise.resolve(‘done’);
     promise.then((val)=> console.log(val));
 
@@ -89,3 +92,4 @@ En este ejemplo hacemos que promise sea resuelto positivamente, pero imponemos m
 	    .then((val) => {throw new Error(“fail”)})
 	    .then((val) => console.log(val))
 	    .catch((err) => console.error(err));
+```

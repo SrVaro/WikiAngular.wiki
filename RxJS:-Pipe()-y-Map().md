@@ -63,4 +63,6 @@ Las funciones **pipe() y map()** nos ayudan a escribir código más limpio y men
 
 Una gran ventaja de usar **map()** radica en que el resultado de las operaciones no realiza ningún tipo de mutación en el array original, **map()** retorna un nuevo array con los resultados esperados.
 
+
+
 REALIZADO POR: FRANCISCO JOSÉ SÁNCHEZ ROMERO

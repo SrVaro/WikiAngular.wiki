@@ -62,3 +62,5 @@ Y en este otro caso hacemos uso también del operador **map()** para poder envia
 Las funciones **pipe() y map()** nos ayudan a escribir código más limpio y menos propenso errores. En el caso de **map()**, presenta una sencillez asombrosa al momento de realizar algunas operaciones al recorrer arrays. Además, **map()** es una de la funciones mas usadas en el desarrollo con Angular.
 
 Una gran ventaja de usar **map()** radica en que el resultado de las operaciones no realiza ningún tipo de mutación en el array original, **map()** retorna un nuevo array con los resultados esperados.
+
+REALIZADO POR: FRANCISCO JOSÉ SÁNCHEZ ROMERO

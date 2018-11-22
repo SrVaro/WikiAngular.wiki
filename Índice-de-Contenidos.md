@@ -5,4 +5,8 @@
 * Promises
 * RxJS: Pipe() y Map()
 
-_Autores: Pedro, Ricardo, Álvaro Luque, Francisco José_
+_Autores: 
+* Pedro: Promises  
+* Ricardo: Observables
+* Álvaro Luque: Comunicación entre componentes
+* Francisco José: RxJS: Pipe() y Map()
